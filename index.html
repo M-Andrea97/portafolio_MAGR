@@ -333,36 +333,40 @@ nav .cta{background:var(--accbg);color:var(--onacc);font-weight:700}
 
 <style>
 #experiencia{padding:var(--sp) 0}
-.tl{position:relative;margin-top:32px;padding-left:34px}
-.tl::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:var(--line)}
-.tl .fill{position:absolute;left:9px;top:0;width:2px;height:0;background:var(--accbg)}
-.job{position:relative;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px;padding:0 0 46px}
-.job::before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc);transition:background .3s}
-.job.in::before{background:var(--accbg)}
-.job .when{font-weight:700;color:var(--acc)}
-.job h3{font-size:clamp(21px,2.5vw,27px)}
-.job .org{color:var(--soft);margin:4px 0 12px}
-.job ul{margin:0;padding-left:18px}.job li{margin-bottom:6px}
-.job li a{color:var(--acc);font-weight:700}
-@media(max-width:700px){.job{grid-template-columns:1fr;gap:4px}}
-.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:10px}
-.box{background:var(--tint);border-radius:24px;padding:26px}
-.box h3{font-size:22px;margin-bottom:14px}
-.edu{list-style:none;margin:0;padding:0}
-.edu li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.edu li:last-child{border:0}
-.edu b{color:var(--acc);font-size:14px;padding-top:2px}
-.edu span{display:block;font-size:14px;color:var(--soft)}
-.tools{display:flex;flex-wrap:wrap;gap:8px}
-.tools span{background:var(--card);border-radius:999px;padding:8px 16px;font-weight:500}
-@media(max-width:760px){.extra{grid-template-columns:1fr}}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.place{display:flex;flex-direction:column;gap:10px;background:var(--tint);border-radius:24px;padding:26px;min-height:240px}
+.place.feat{grid-column:span 2;background:var(--clay);color:var(--onacc)}
+.place small{font-size:14px;color:var(--soft)}
+.place.feat small{color:inherit;opacity:.85}
+.place h3{font-size:clamp(22px,2.4vw,28px)}
+.place .pos{font-weight:700;font-size:15px}
+.place p{margin:0;color:var(--soft)}
+.place.feat p{color:inherit;opacity:.92;font-size:18px;max-width:40ch}
+.place .go{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc);background:transparent;color:var(--acc);font-weight:700;display:inline-flex;align-items:center;text-decoration:none}
+.place .go:hover{background:var(--accbg);color:var(--onacc)}
+.place.feat .go{border-color:#fff;color:#fff}.place.feat .go:hover{background:#fff;color:var(--clay)}
+.skills{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.skills>div{border-top:1px solid var(--line);padding-top:18px}
+.skills h3{font-size:18px;margin-bottom:12px}
+.tags2{display:flex;flex-wrap:wrap;gap:8px}
+.tags2 span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}
+.tags2 span b{font-weight:700}
+@media(max-width:900px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:1fr}}
+@media(max-width:600px){.places{grid-template-columns:1fr}.place.feat{grid-column:auto}.place{min-height:0}}
 </style>
 <section id="experiencia">
   <div class="wrap">
-    <h2 class="rv">Experiencia</h2>
-    <div class="tl" id="tl"><div class="fill" id="fill"></div><article class="job"><div class="when">Sep 2024 — hoy</div><div><h3>Profesional community manager</h3><p class="org">Universidad de La Salle</p><ul><li>Lidera la estrategia de contenidos y la presencia digital en Facebook, Instagram, LinkedIn, TikTok y X.</li><li>Creó y gestiona el <a href="https://www.instagram.com/channel/AbaUBg_hwbXf9bYd/" target="_blank" rel="noopener">canal de difusión de Instagram</a>.</li><li>Creó el <a href="https://canva.link/57zx37eqw12c3jw" target="_blank" rel="noopener">Manual de Redes Sociales</a> para facultades, programas, unidades de negocio y sedes, adoptado como lineamiento estratégico por múltiples equipos.</li><li>Campañas con microinfluencers y alianzas con Frisby, Dunkin' y Mundo Aventura.</li></ul></div></article><article class="job"><div class="when">Sep — Dic 2025</div><div><h3>Comunicadora social</h3><p class="org">Proyecto de investigación · Villa de Leyva, Boyacá</p><ul><li>Diseñó, produjo y entregó productos comunicativos para visibilizar los avances e impactos del proyecto “Diseño, implementación y evaluación de un programa con enfoque de género para el fortalecimiento de capacidades para la resiliencia socio-ecológica y el empoderamiento económico en la adaptación a la crisis climática en familias rurales de Villa de Leyva”.</li><li>Resultado: una <a href="https://lnkd.in/p/eXSBRQjM" target="_blank" rel="noopener">galería fotográfica</a> del proyecto.</li></ul></div></article><article class="job"><div class="when">Ago 2023 — Sep 2024</div><div><h3>Analista profesional de comunicaciones y mercadeo</h3><p class="org">Universidad de San Buenaventura</p><ul><li>Estrategias de comunicación digital para Instagram, Facebook, TikTok y LinkedIn.</li><li>Creó y gestionó el <a href="https://www.whatsapp.com/channel/0029VaoA6y89RZAXcPenGM18" target="_blank" rel="noopener">canal de WhatsApp</a>.</li><li>Participó en la primera fase del plan estratégico de comunicaciones.</li></ul></div></article><article class="job"><div class="when">Oct 2022 — Mar 2023</div><div><h3>Auxiliar de mercadeo y comunicaciones</h3><p class="org">UNIMINUTO</p><ul><li>Contenidos para Facebook, Instagram y YouTube de las Rectorías Bogotá y Virtual.</li><li>Notas web orientadas a SEO y difusión multicanal.</li></ul></div></article><article class="job"><div class="when">Ene 2021 — Oct 2022</div><div><h3>Coordinadora de equipos</h3><p class="org">Freelance</p><ul><li>Coordinó equipos creativos y locutores en Latinoamérica para proyectos de YouTube.</li><li>Cronogramas, flujos de trabajo y control de calidad.</li></ul></div></article></div>
-    <div class="extra">
-      <div class="box rv"><h3>Formación</h3><ul class="edu" id="edu"><li><b>En curso</b><div>Máster en Comunicación Corporativa<span>Universidad Internacional de La Rioja (UNIR)</span></div></li><li><b>En curso</b><div>PSU en Marketing Digital<span>Universidad Internacional de La Rioja (UNIR)</span></div></li><li><b>2023</b><div>Desarrollo Web Front End (React)<span>BIT · 80 horas</span></div></li><li><b>2020</b><div>Comunicadora Social y Periodista<span>UNIMINUTO</span></div></li></ul></div>
-      <div class="box rv"><h3>Herramientas y redes</h3><div class="tools" id="tools"><span>Instagram</span><span>TikTok</span><span>Facebook</span><span>LinkedIn</span><span>X</span><span>YouTube</span><span>Meta Business Suite</span><span>Canva</span><span>Adobe Premiere Pro</span><span>CapCut</span><span>Fotografía</span><span>SEO</span><span>React básico</span><span>Herramientas de IA</span><span>Social listening</span></div></div>
+    <div class="rv"><h2>Dónde he trabajado</h2><p class="sub">Cada lugar, un reto distinto. Toca "Ver proyectos" para ver el trabajo que hice en cada uno.</p></div>
+    <div class="places">
+      <article class="place feat rv"><small>Sep 2024 — hoy</small><h3>Universidad de La Salle</h3><span class="pos">Community manager</span><p>Hice crecer la comunidad de @unisallecol en más de 43 mil seguidores y creé el Manual de Redes Sociales que hoy guía a facultades, programas y sedes.</p><button class="go" data-o="ls" type="button">Ver proyectos</button></article>
+      <article class="place rv"><small>Sep — Dic 2025</small><h3>Proyecto de investigación en Villa de Leyva</h3><span class="pos">Comunicadora social</span><p>Contar con imágenes la resiliencia de familias rurales frente a la crisis climática.</p><a class="go" href="https://lnkd.in/p/eXSBRQjM" target="_blank" rel="noopener">Ver galería</a></article>
+      <article class="place rv"><small>Ago 2023 — Sep 2024</small><h3>Universidad de San Buenaventura</h3><span class="pos">Analista de comunicaciones y mercadeo</span><p>Creé el canal de WhatsApp de la universidad y lancé la Tienda U a partir de lo que pedía la comunidad.</p><button class="go" data-o="usb" type="button">Ver proyectos</button></article>
+      <article class="place rv"><small>Oct 2022 — Mar 2023</small><h3>UNIMINUTO</h3><span class="pos">Auxiliar de mercadeo y comunicaciones</span><p>Contenido para Facebook, Instagram y YouTube, y notas web con enfoque SEO.</p><button class="go" data-o="um" type="button">Ver proyectos</button></article>
+      <article class="place rv"><small>Ene 2021 — Oct 2022</small><h3>Freelance</h3><span class="pos">Coordinadora de equipos creativos</span><p>Coordiné equipos creativos y locutores en Latinoamérica para proyectos de YouTube.</p></article>
+    </div>
+    <div class="skills">
+      <div class="rv"><h3>Formación</h3><div class="tags2"><span><b>Máster en Comunicación Corporativa</b> · UNIR, en curso</span><span><b>PSU en Marketing Digital</b> · UNIR, en curso</span><span><b>Desarrollo Web Front End</b> · BIT, 2023</span><span><b>Comunicadora Social y Periodista</b> · UNIMINUTO, 2020</span></div></div>
+      <div class="rv"><h3>Herramientas</h3><div class="tags2"><span>Instagram</span><span>TikTok</span><span>Facebook</span><span>LinkedIn</span><span>X</span><span>YouTube</span><span>Meta Business Suite</span><span>Canva</span><span>Adobe Premiere Pro</span><span>CapCut</span><span>Herramientas de IA</span><span>Social listening</span><span>SEO</span></div></div>
     </div>
   </div>
 </section>
@@ -536,7 +540,9 @@ addEventListener('keydown',e=>{if(!viewer.classList.contains('on'))return;if(e.k
 let sx=null;viewer.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
 viewer.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)(dx<0?next:prev)();sx=null});
 
-const tl=document.getElementById('tl');
+
+/* experiencia: ver proyectos por lugar */
+document.querySelectorAll('.place .go[data-o]').forEach(b=>{const L=P.filter(p=>p.o===b.dataset.o);b.textContent=`Ver proyectos (${L.length})`;b.onclick=()=>{list=L;openV(0)}});
 /* aparición al hacer scroll */
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv,.job').forEach(el=>ro.observe(el));
@@ -545,10 +551,7 @@ document.querySelectorAll('.rv,.job').forEach(el=>ro.observe(el));
 const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.n,p=el.dataset.p||'';const st=performance.now();const f=t=>{const k=Math.min(1,(t-st)/1200);el.textContent=p+Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);co.unobserve(el)}),{threshold:.5});
 document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
 
-/* línea de tiempo que se llena */
-const fill=document.getElementById('fill');
-const onScroll=()=>{const r=tl.getBoundingClientRect(),h=innerHeight*.6;fill.style.height=Math.max(0,Math.min(r.height,h-r.top))+'px'};
-addEventListener('scroll',onScroll,{passive:true});onScroll();
+
 
 /* portada: rol que se escribe solo */
 const tw=document.getElementById('tw'),W=['estratega de comunicación','gestora de crisis','planificadora de contenidos','fotógrafa de eventos','community manager'];
